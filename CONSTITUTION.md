@@ -106,7 +106,7 @@ flowchart LR
 | Unit / component tests | Vitest + React Testing Library (jsdom) | opt-in |
 | E2E tests | Playwright | opt-in |
 | Component catalog | Storybook (`@storybook/nextjs-vite`) | opt-in |
-| Hosting (static) | **GitHub Pages** on the user's **personal** GitHub account, via GitHub Actions | all |
+| Hosting (static) | **GitHub Pages** under the dedicated **`freela-mgmt`** GitHub account, via GitHub Actions | all |
 | Process API | **Cloud Functions for Firebase (2nd gen)**, Node.js LTS, Fastify (or Express) app exported as an HTTPS function, OpenAPI 3 | T1+ |
 | Database | **Firestore** | T1+ |
 | Abuse protection | Firebase **App Check** (reCAPTCHA Enterprise) + rate limiting | T1+ |
@@ -363,20 +363,20 @@ Report exactly which checks ran and which optional tools were disabled. Do not p
 
 ### Release stages — initial preview and final production
 
-- **Every initial deployment is a preview on the personal GitHub Pages account.** Build Next.js with `output: 'export'`; Pages cannot run the Node server produced by `output: 'standalone'`. Configure the repository basePath, asset paths, unoptimized images and pre-generated routes. Keep the preview noindex and visibly distinguish simulated interactions.
+- **Every initial deployment is a preview under the dedicated `freela-mgmt` GitHub Pages account.** Build Next.js with `output: 'export'`; Pages cannot run the Node server produced by `output: 'standalone'`. Configure the repository basePath, asset paths, unoptimized images and pre-generated routes. Keep the preview noindex and visibly distinguish simulated interactions.
 - **Do not deploy anything to Firebase during the initial preview**, including backend functions, rules, databases, queues, authentication or storage. Requested T1–T4 capabilities retain their intended architecture and local/emulator validation, but the public preview uses explicit demo fixtures/adapters. Do not collect real submissions, send emails, accept uploads or present simulated authentication/persistence as working. Existing real contact links can remain functional.
 - **Firebase is the final release destination only when the user explicitly requests it after reviewing the preview.** A favorable review is not an instruction to deploy. Do not require a Firebase project or region merely to publish the Pages preview; collect those values when final release preparation needs them.
 - For final production, use **Firebase Hosting** for the existing static export where suitable, with the production basePath/URLs and indexing policy reviewed; deploy the required Firebase backend targets only for the requested tiers. A future server-rendered/standalone Next.js release requires a separately verified Firebase-compatible server hosting configuration; do not upload a standalone build to static Hosting or change runtime mode automatically.
 - Production workflows must be manually gated/separate from Pages preview pushes. A push to main must not automatically perform the first or an unrequested Firebase release. The deployment rules below apply within these stage boundaries.
 
 
-- **CI/CD platform: GitHub Actions** on the user's **personal** GitHub account. The agent never uses a corporate account or organization.
+- **CI/CD platform: GitHub Actions** under the dedicated **`freela-mgmt`** GitHub account. The default publication owner is `freela-mgmt`; do not fall back to the personal account.
 - **Initial preview: static apps (`web`, `docs`; `storybook` only when enabled) → GitHub Pages.** GitHub Pages serves one site per repository, so a single Pages workflow assembles one artifact: `web` at the root, `docs` under `/docs`, Storybook under `/storybook` only for an explicitly enabled catalog build. It uses `actions/configure-pages`, `actions/upload-pages-artifact` and `actions/deploy-pages`, runs on push to `main` with path filters for these apps and their packages, and is preceded by the build and basic artifact checks; run full quality jobs only when explicitly enabled.
 - `basePath` is `/<repo>` for `https://<user>.github.io/<repo>/` and empty for a custom domain (`CNAME` file in the artifact, configured only when the user provides the domain). Add `.nojekyll` to the artifact.
 - **Firebase backend (T1+) → `firebase deploy`**, with **one workflow per backend app** (`api`, each listener) available only for the explicitly requested final release, filtered by changes to that app or the packages it depends on and deploying only its target (`--only functions:<codebase>`; rules/indexes in their own job). Authentication from GitHub Actions uses Workload Identity Federation (preferred) or a service account key stored as a GitHub secret.
 - The Firebase **project ID and region are `[TBD]`**: ask the user once and store them in `.firebaserc`/config. Never invent them.
-- **GitHub Pages preview publication is autonomous:** when the user requests building or continuing a site, create or reuse a suitable repository on the authenticated personal account, choose a descriptive repository name and public visibility when needed for Pages, enable Pages and publish without a separate confirmation. State the repository and public-source visibility in the delivery. Never use a corporate account or organization. Firebase final release remains a separate explicit user request; this preview authorization does not authorize Firebase deployment.
-- Prerequisites the agent checks (and asks the user to fix, never to paste credentials in chat): `gh auth status` logged in to the personal account; `firebase login` (T1+).
+- **GitHub Pages preview publication is autonomous:** when the user requests building or continuing a site, create or reuse a suitable repository under the configured `freela-mgmt` owner, choose a descriptive repository name and public visibility when needed for Pages, enable Pages and publish without a separate confirmation. State the repository and public-source visibility in the delivery. Do not publish under a different owner without explicit user direction. Firebase final release remains a separate explicit user request; this preview authorization does not authorize Firebase deployment.
+- Prerequisites the agent checks (and asks the user to fix, never to paste credentials in chat): `gh auth status` authenticated as `freela-mgmt` (verify `gh api user --jq .login`), or authenticated access explicitly authorized for that destination; do not request secrets in chat; `firebase login` (T1+).
 - GitHub Pages on a free plan requires a **public** repository; warn the user that the source code becomes public.
 
 ---
@@ -404,7 +404,7 @@ Report exactly which checks ran and which optional tools were disabled. Do not p
 
 | Item | Status |
 |---|---|
-| GitHub repository name and visibility (personal account) | `[choose autonomously for the Pages preview; preserve an existing repository and visibility when compatible]` |
+| GitHub repository name and visibility (`freela-mgmt` account) | `[choose autonomously for the Pages preview; preserve an existing repository and visibility when compatible]` |
 | Custom domain for GitHub Pages | `[TBD - optional]` |
 | Firebase project ID and region | `[TBD - ask when preparing the requested final Firebase release]` |
 | Email sender, recipients and delivery setup (Trigger Email extension or SMTP) | `[TBD - use mock until provided]` |

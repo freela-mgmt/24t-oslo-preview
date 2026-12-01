@@ -1,6 +1,6 @@
 {
-  "basePath": "/docs",
-  "siteUrl": "http://localhost:3010",
+  "basePath": "/24t-oslo-preview/docs",
+  "siteUrl": "https://freela-mgmt.github.io",
   "infra": {
     "config": {
       "provider": "json"
