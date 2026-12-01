@@ -1,0 +1,11 @@
+{
+  "tooling": {
+    "storybook": false
+  },
+  "quality": {
+    "tests": false,
+    "lint": false,
+    "lighthouse": true,
+    "coverage": false
+  }
+}

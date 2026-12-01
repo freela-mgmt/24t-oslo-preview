@@ -1,0 +1,350 @@
+{
+  "brand": "24T Oslo Rørservice AS",
+  "locale": "nb-NO",
+  "preview": "Uavhengig designkonsept · Ikke den offisielle nettsiden",
+  "skip": "Hopp til innholdet",
+  "mobileMenu": "Meny",
+  "mainNavigation": "Hovedmeny",
+  "mobileNavigation": "Mobilmeny",
+  "nav": [
+    {
+      "label": "Tjenester",
+      "href": "/#tjenester"
+    },
+    {
+      "label": "Om oss",
+      "href": "/om-oss/"
+    },
+    {
+      "label": "Spørsmål og priser",
+      "href": "/ofte-stilte-sporsmal/"
+    },
+    {
+      "label": "Kontakt",
+      "href": "/kontakt/"
+    }
+  ],
+  "contact": {
+    "phone": "22 52 20 20",
+    "phoneHref": "tel:+4722522020",
+    "email": "post@24ror.no",
+    "emailHref": "mailto:post@24ror.no?subject=Foresp%C3%B8rsel%20om%20r%C3%B8rleggerarbeid&body=Hei24T%2C%0A%0AJeg%20%C3%B8nsker%20hjelp%20med%3A%0A%0AAdresse%3A%0ATelefon%3A%0A",
+    "address": "Nedre Skøyen Vei 11",
+    "city": "0276 Oslo",
+    "country": "Norge",
+    "mapsHref": "https://www.google.com/maps/search/?api=1&query=Google&query_place_id=ChIJMasNvZJtQUYR3ZA07zXeikg",
+    "office": "Mandag–fredag 08:00–16:00",
+    "emergency": "Døgnvakt ·365 dager",
+    "call": "Ring oss nå",
+    "emailLabel": "Send e-post",
+    "quote": "Be om tilbud",
+    "directions": "Finn veien",
+    "officialForm": "Åpne kontaktskjema på dagens nettsted",
+    "officialFormHref": "https://24ror.no/kontakt/",
+    "officeLabel": "Kontortid",
+    "emergencyLabel": "Akutt hjelp",
+    "addressLabel": "Besøk oss",
+    "emailNote": "E-post åpnes i e-postprogrammet ditt. Ved akutte problemer, ring oss."
+  },
+  "home": {
+    "eyebrow": "OSLO OG OMEGN · SKØYEN",
+    "title": [
+      "Rørleggerhjelp.",
+      "Hele døgnet."
+    ],
+    "intro": "Akutt hjelp eller planlagt arbeid på bad, kjøkken og rør. Vi er her når du trenger en rørlegger.",
+    "availability": "Døgnvakt hele året",
+    "heroCardLabel": "DET STARTER MED EN TELEFON",
+    "heroCardText": "Fortell oss hva du trenger hjelp med. Vi avklarer neste steg sammen.",
+    "photoAlt": "Teamet i 24T Oslo Rørservice, fotografert samlet utendørs",
+    "photoLabel": "FOLKENE BAK 24T",
+    "photoNote": "Lokalt i Oslo. Klare for jobben.",
+    "serviceEyebrow": "DETTE HJELPER VI DEG MED",
+    "serviceTitle": "Små reparasjoner.\nStore prosjekter.",
+    "serviceIntro": "For deg som trenger rask hjelp, og deg som planlegger noe nytt. Vi jobber for både hjem og bedrifter.",
+    "serviceLink": "Se tjenesten",
+    "trustLabel": "DET KUNDENE FORTELLER",
+    "trustTitle": "Godt arbeid\nmerkes.",
+    "trustText": "Vi tar tilbakemeldinger på alvor. Se hva kundene skriver om sine erfaringer med 24T på Google.",
+    "googleLabel": "Google-anmeldelser",
+    "googleCount": "452 anmeldelser",
+    "googleScore": "4,9",
+    "googleDate": "Kontrollert 1. desember 2026",
+    "googleLink": "Les anmeldelsene på Google",
+    "teamEyebrow": "MENNESKENE BAK JOBBEN",
+    "teamTitle": "Møt folkene\nbak 24T.",
+    "teamText": "Rørleggerarbeid handler også om tillit. Bli kjent med teamet som møter deg, enten oppdraget er lite eller stort.",
+    "teamLink": "Mer om oss",
+    "teamAlt": "André Jacobsen, daglig leder i 24T Oslo Rørservice",
+    "faqEyebrow": "GREIT Å VITE",
+    "faqTitle": "Noe du\nlurer på?",
+    "faqLink": "Alle spørsmål og priser",
+    "processEyebrow": "FRA FØRSTE KONTAKT",
+    "processTitle": "En tydelig vei videre.",
+    "process": [
+      {
+        "title": "Ta kontakt",
+        "text": "Ring ved akutte problemer, eller send e-post om planlagt arbeid."
+      },
+      {
+        "title": "Fortell om oppgaven",
+        "text": "Beskriv hva som skjer, hvor det er og hvilken hjelp du trenger."
+      },
+      {
+        "title": "Avtal neste steg",
+        "text": "Vi avklarer omfang, prisinformasjon og veien videre sammen."
+      }
+    ]
+  },
+  "services": [
+    {
+      "slug": "proff-rorlegger",
+      "number": "01",
+      "label": "Rørleggertjenester",
+      "title": "Små reparasjoner.\nStore prosjekter.",
+      "summary": "Bad, kjøkken og VVS — for hjem og bedrift.",
+      "intro": "Fra en kran som drypper til planlagt arbeid på bad og kjøkken. Vi hjelper privatpersoner og bedrifter i Oslo og omegn.",
+      "paragraphs": [
+        "Godt rørleggerarbeid starter med å forstå hva du trenger. Vi arbeider med vann, varme og sanitær, og hjelper med både vedlikehold, utskifting og nye installasjoner.",
+        "Fortell oss om oppgaven. Sammen avklarer vi omfanget og neste steg før arbeidet planlegges."
+      ],
+      "points": [
+        "Bad, kjøkken og sanitær",
+        "Varmtvannsberedere og kraner",
+        "Montering og utskifting av VVS-utstyr",
+        "Vedlikehold for privatpersoner og bedrifter"
+      ],
+      "source": "https://24ror.no/proff-rorlegger/",
+      "eyebrow": "PLANLAGT ARBEID",
+      "nextTitle": "Skal vi se på oppgaven?",
+      "meta": "Rørlegger i Oslo for bad, kjøkken og VVS. Kontakt 24T Oslo Rørservice for å avtale neste steg."
+    },
+    {
+      "slug": "akutt-rorlegger",
+      "number": "02",
+      "label": "Akutt døgnvakt",
+      "title": "Når det haster,\nring oss.",
+      "summary": "Rørleggervakt hele døgnet, hele året.",
+      "intro": "En lekkasje eller et rørbrudd følger ikke kontortiden. Vi tilbyr rørleggervakt i Oslo og omegn,365 dager i året.",
+      "paragraphs": [
+        "Ved akutte problemer er telefon den direkte veien til oss. Ring 22 52 20 20 og beskriv situasjonen, adressen og hva du har oppdaget.",
+        "Vi avklarer behovet og veien videre. Pris og tilgjengelighet avhenger av oppdraget; be om informasjon når du ringer."
+      ],
+      "points": [
+        "Vannlekkasjer og rørbrudd",
+        "Tette avløp og toaletter",
+        "Frostrelaterte rørproblemer",
+        "Hjelp til privatpersoner og bedrifter"
+      ],
+      "source": "https://24ror.no/akutt-rorlegger/",
+      "eyebrow": "DØGNVAKT ·365 DAGER",
+      "nextTitle": "Trenger du hjelp nå?",
+      "meta": "Akutt rørlegger og døgnvakt i Oslo. Ring 24T Oslo Rørservice på 22 52 20 20 ved lekkasje, rørbrudd eller tett avløp."
+    },
+    {
+      "slug": "tett-avlop",
+      "number": "03",
+      "label": "Tett avløp",
+      "title": "Få flyt\ni hverdagen igjen.",
+      "summary": "Hjelp med tette sluk, avløp og toaletter.",
+      "intro": "Vann som renner sakte eller blir stående, er et tegn på at avløpet trenger oppmerksomhet. Vi hjelper med å finne og utbedre problemet.",
+      "paragraphs": [
+        "Tette avløp kan ha flere årsaker. Vi vurderer situasjonen og velger en fremgangsmåte som passer rørene og omfanget av blokkeringen.",
+        "Ved behov benytter vi høytrykksspyling. For problemer som kommer tilbake, oppgir vi også kamerainspeksjon og dokumentasjon som en del av tjenestetilbudet. Ta kontakt for å avklare hva oppdraget trenger."
+      ],
+      "points": [
+        "Tette sluk og avløp",
+        "Toaletter og kjøkkenavløp",
+        "Høytrykksspyling ved behov",
+        "Kamerainspeksjon ved tilbakevendende problemer"
+      ],
+      "source": "https://24ror.no/tett-avlop/",
+      "eyebrow": "SLUK OG AVLØP",
+      "nextTitle": "Har vannet stoppet opp?",
+      "meta": "Hjelp med tett avløp, sluk og toalett i Oslo. Kontakt 24T Oslo Rørservice for vurdering og avløpsrens."
+    },
+    {
+      "slug": "rorbrudd",
+      "number": "04",
+      "label": "Rørbrudd",
+      "title": "Et rørbrudd\ntrenger handling.",
+      "summary": "Lokalisering og reparasjon av skadde rør.",
+      "intro": "Et rørbrudd kan gi store problemer. Kontakt oss på telefon ved en akutt situasjon, så avklarer vi behovet for hjelp.",
+      "paragraphs": [
+        "Vi hjelper med å lokalisere problemet og reparere eller skifte ut skadde rør. Arbeidet tilpasses situasjonen og rørsystemet.",
+        "Vi utfører både mindre reparasjoner og større utskiftinger for boliger og bedrifter. Du kan også ta kontakt for planlagt vedlikehold av eldre rørsystemer."
+      ],
+      "points": [
+        "Lokalisering av rørbrudd",
+        "Reparasjon og utskifting",
+        "Eldre vann- og avløpsrør",
+        "Akutte og planlagte oppdrag"
+      ],
+      "source": "https://24ror.no/rorbrudd/",
+      "eyebrow": "REPARASJON OG UTSKIFTING",
+      "nextTitle": "Mistanke om rørbrudd?",
+      "meta": "Rørbrudd i Oslo? Kontakt 24T Oslo Rørservice for hjelp med lokalisering, reparasjon og utskifting av rør."
+    },
+    {
+      "slug": "vannlekkasje",
+      "number": "05",
+      "label": "Vannlekkasje",
+      "title": "Finn lekkasjen.\nTa tak i problemet.",
+      "summary": "Vurdering og utbedring av vannlekkasjer.",
+      "intro": "En dryppende kobling og en skjult lekkasje krever ulike løsninger. Vi hjelper deg å avklare hva som må gjøres.",
+      "paragraphs": [
+        "Vannlekkasjer kan oppstå i toaletter, kraner, koblinger eller skjulte rør. Tidlig oppdagelse og utbedring kan begrense følgeskadene.",
+        "Vi arbeider med både akutte lekkasjer og planlagt kontroll og vedlikehold. Ring oss ved en akutt situasjon, eller send en beskrivelse på e-post for planlagt arbeid."
+      ],
+      "points": [
+        "Lekkasjer fra rør og koblinger",
+        "Toaletter og kraner som drypper",
+        "Utbedring og utskifting",
+        "Kontroll og vedlikehold"
+      ],
+      "source": "https://24ror.no/vannlekkasje/",
+      "eyebrow": "KONTROLL OG UTBEDRING",
+      "nextTitle": "Har du oppdaget en lekkasje?",
+      "meta": "Vannlekkasje i Oslo?24T Oslo Rørservice hjelper med vurdering, reparasjon og vedlikehold av vannrør og VVS."
+    }
+  ],
+  "common": {
+    "back": "Til forsiden",
+    "services": "Tjenester",
+    "included": "Dette kan vi hjelpe med",
+    "related": "Se også",
+    "source": "Informasjonen bygger på dagens nettsted",
+    "contactTitle": "Trenger du\nen rørlegger?",
+    "contactText": "Ring for rask kontakt. For planlagt arbeid kan du også sende en e-post.",
+    "contactEyebrow": "LA OSS TA NESTE STEG",
+    "readMore": "Les mer",
+    "phoneLabel": "Telefon",
+    "notFoundTitle": "Denne siden finnes ikke.",
+    "notFoundText": "Gå til forsiden eller kontakt oss direkte."
+  },
+  "about": {
+    "eyebrow": "LOKALT I OSLO",
+    "title": "Folkene. Faget.\nJobben som skal gjøres.",
+    "intro": "Vi hjelper privatpersoner og bedrifter med rørleggerarbeid i Oslo og omegn. Kvalitet, ryddighet og kundeservice står sentralt.",
+    "paragraphs": [
+      "24T Oslo Rørservice arbeider med vann, varme og sanitær — fra mindre reparasjoner til større oppdrag. Vi holder til på Skøyen og tilbyr både planlagt service og døgnvakt.",
+      "På dagens nettsted beskriver vi over 30 års erfaring og rundt 1 000 oppdrag i året. Det viktigste for deg er at vi lytter til oppgaven og avtaler hva som skal gjøres."
+    ],
+    "teamTitle": "Menneskene bak 24T",
+    "teamPhotoAlt": "Teamet i 24T Oslo Rørservice",
+    "people": [
+      {
+        "name": "André Jacobsen",
+        "role": "Daglig leder",
+        "image": "andre.webp",
+        "alt": "Portrett av André Jacobsen"
+      },
+      {
+        "name": "Kenneth Furulund",
+        "role": "Serviceleder",
+        "image": "kenneth.webp",
+        "alt": "Portrett av Kenneth Furulund"
+      }
+    ]
+  },
+  "visit": {
+    "eyebrow": "VI HJELPER DEG VIDERE",
+    "title": "Ta kontakt.\nVi tar neste steg sammen.",
+    "intro": "Akutt problem? Ring oss. For planlagt rørleggerarbeid kan du beskrive oppgaven på e-post eller bruke kontaktskjemaet på dagens nettsted.",
+    "formNote": "Dette designkonseptet har ikke eget skjema eller chat. Lenken åpner bedriftens eksisterende kontaktside.",
+    "mapLabel": "Skøyen, Oslo"
+  },
+  "faq": {
+    "eyebrow": "SPØRSMÅL OG PRISINFORMASJON",
+    "title": "Greit å vite.\nFør vi setter i gang.",
+    "intro": "Her finner du svar og publiserte priseksempler fra dagens nettsted. Be om prisinformasjon for ditt oppdrag; omfang, materiell og tillegg kan påvirke totalen.",
+    "priceTitle": "Publiserte priseksempler",
+    "priceDate": "Hentet fra dagens nettsted 1. desember 2026. Bekreft gjeldende vilkår når du bestiller.",
+    "prices": [
+      {
+        "label": "Timepris, hverdager 08–16",
+        "value": "1 500 kr",
+        "note": "Inkl. mva. Gjelder publisert ordinær timepris."
+      },
+      {
+        "label": "Publisert minstepris i Oslo",
+        "value": "3 000 kr",
+        "note": "Avklar hva som inngår, og hvordan tillegg beregnes."
+      },
+      {
+        "label": "Servicebil / oppmøte",
+        "value": "1 300 kr",
+        "note": "Inkl. mva., per oppdrag / per dag slik det står på dagens nettsted."
+      },
+      {
+        "label": "Akutt utrykning, privat",
+        "value": "5 000 kr",
+        "note": "Inkl. mva. Bedrift/styre/forsikringssak er publisert til 8 990 kr inkl. mva."
+      }
+    ],
+    "priceSource": "Se prisinformasjonen på dagens nettsted",
+    "items": [
+      {
+        "question": "Har dere døgnvakt?",
+        "answer": "Ja. Vi tilbyr rørleggervakt 365 dager i året. Ring 22 52 20 20 ved akutte problemer."
+      },
+      {
+        "question": "Hvilke områder dekker dere?",
+        "answer": "Vi holder til på Skøyen og arbeider i Oslo og omegn. Ta kontakt for å avklare oppdrag på din adresse."
+      },
+      {
+        "question": "Hvordan bestiller jeg et oppdrag?",
+        "answer": "Ring oss, send e-post til post@24ror.no eller bruk kontaktskjemaet på dagens nettsted. Ved akutte situasjoner anbefaler vi telefon."
+      },
+      {
+        "question": "Hjelper dere både private og bedrifter?",
+        "answer": "Ja. Vi utfører rørleggerarbeid for både privatpersoner og bedrifter, fra vedlikehold til større prosjekter."
+      },
+      {
+        "question": "Kan jeg få prisinformasjon før arbeidet?",
+        "answer": "Ta kontakt og beskriv oppgaven. Dagens nettsted oppgir både timepris, minstepris og tillegg. Be om en avklaring av hva som gjelder for ditt oppdrag."
+      },
+      {
+        "question": "Får jeg dokumentasjon på arbeidet?",
+        "answer": "Dagens nettsted beskriver dokumentasjon gjennom Boligmappa og et eget dokumentasjonsgebyr. Avklar behov, omfang og pris ved bestilling."
+      },
+      {
+        "question": "Kan dere montere utstyr jeg har kjøpt selv?",
+        "answer": "Dagens nettsted oppgir at dette er mulig, med egne pris- og garantivilkår. Ta kontakt før bestilling, så avklarer vi utstyret og arbeidet."
+      }
+    ],
+    "priceSourceHref": "https://24ror.no/ofte-stilte-sporsmal/"
+  },
+  "footer": {
+    "tagline": "Rørleggerhjelp for hjem og bedrift. Oslo og omegn.",
+    "note": "Uavhengig designkonsept. Dette er ikke bedriftens offisielle nettsted. Kontaktlenkene går til bedriften.",
+    "copyright": "24T Oslo Rørservice AS · Designkonsept",
+    "organization": "Org.nr. 935 028 965 MVA",
+    "servicesLabel": "Tjenester",
+    "contactLabel": "Kontakt",
+    "docsLabel": "Om denne forhåndsvisningen"
+  },
+  "seo": {
+    "home": {
+      "title": "Rørlegger i Oslo | 24T Oslo Rørservice AS",
+      "description": "Rørleggerhjelp i Oslo og omegn. Planlagt VVS-arbeid og døgnvakt. Ring 22 52 20 20 eller kontakt 24T Oslo Rørservice."
+    },
+    "om-oss": {
+      "title": "Om oss | 24T Oslo Rørservice AS",
+      "description": "Møt teamet i 24T Oslo Rørservice. Rørleggerarbeid for privatpersoner og bedrifter i Oslo og omegn."
+    },
+    "kontakt": {
+      "title": "Kontakt | 24T Oslo Rørservice AS",
+      "description": "Kontakt 24T Oslo Rørservice:22 52 20 20, post@24ror.no. Nedre Skøyen Vei 11,0276 Oslo. Døgnvakt hele året."
+    },
+    "ofte-stilte-sporsmal": {
+      "title": "Spørsmål og priser | 24T Oslo Rørservice AS",
+      "description": "Svar på vanlige spørsmål om rørleggerarbeid, kontakt og publiserte priseksempler fra 24T Oslo Rørservice."
+    }
+  },
+  "schema": {
+    "postalCode": "0276",
+    "addressLocality": "Oslo",
+    "addressCountry": "NO"
+  }
+}

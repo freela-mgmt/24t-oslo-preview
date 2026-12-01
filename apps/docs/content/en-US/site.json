@@ -1,0 +1,38 @@
+{
+  "title": "24T Oslo R\u00f8rservice \u2014 preview notes",
+  "description": "T0 static preview, source provenance, motion decisions and release limitations.",
+  "sections": [
+    {
+      "title": "Scope and contact",
+      "text": "Nine Norwegian pages. Real phone/mailto links and a clearly identified external link to the existing official contact page. No new form, chat, file upload, data storage or email delivery. No Firebase deployment."
+    },
+    {
+      "title": "Research and assets",
+      "text": "Research: research/24t-oslo-rorservice in the Site Studio workspace. Original photographs/logo from24ror.no; source provenance and unknown republication rights are recorded in design-assets/media-provenance.json ([TBD - license]). No official Instagram/Facebook profile was confirmed or used."
+    },
+    {
+      "title": "Architecture and configuration",
+      "text": "CMS port \u2192 validated JSON adapter \u2192 ContentFactory extends AbstractFactory. ConfigManager selects json/env configuration; infra.cms.provider=json. Web locale nb-NO, docs en-US; basePath/siteUrl set at build time. No runtime server required."
+    },
+    {
+      "title": "Design and motion",
+      "text": "Emil design engineering/ask-emil route to animate and choreograph. CSS first-view hierarchy and one-shot content discovery; urgent contact remains immediately usable. Reduced motion and keyboard paths are respected. Exact plan and review in design-assets."
+    },
+    {
+      "title": "Quality defaults",
+      "text": "Build/export and direct browser review required. Lighthouse enabled for comparison with the original site. Storybook, automated tests, lint and coverage remain disabled."
+    },
+    {
+      "title": "Source facts and limits",
+      "text": "Google snapshot4.9/452 on2026-12-01; no fabricated customer quotes. Published pricing is dated and conditional, with minimum/vehicle charges shown separately. One-hour response promises and undated national damage statistics are omitted."
+    },
+    {
+      "title": "Publication",
+      "text": "Personal GitHub Pages preview, public repository24t-oslo-preview, noindex. Existing production website remains24ror.no. A final Firebase release requires a separate explicit request."
+    },
+    {
+      "title": "Implementation review",
+      "text": "Nine static routes reviewed at390/768/1440 widths. Native mobile menu and FAQ keep keyboard actions immediate. Motion review found no layout-property animation; local SVG MIME issue fixed. Inter Latin subset reduced font transfer from352240 to48256 bytes. Final Lighthouse/publication details are linked in the research handoff."
+    }
+  ]
+}

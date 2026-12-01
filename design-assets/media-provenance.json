@@ -1,0 +1,44 @@
+[
+  {
+    "id": "logo-full",
+    "source_url": "https://24ror.no/wp-content/themes/24r/assets/img/logo-24t-full.svg",
+    "output": "apps/web/public/images/logo-full.svg",
+    "rights_status": "[TBD - license]",
+    "description": "Official full logo"
+  },
+  {
+    "id": "logo-mark",
+    "source_url": "https://24ror.no/wp-content/themes/24r/assets/img/logo-24t.png",
+    "output": "apps/web/public/images/logo-mark.webp",
+    "rights_status": "[TBD - license]",
+    "description": "Official brand mark"
+  },
+  {
+    "id": "team-hero",
+    "source_url": "https://24ror.no/wp-content/themes/24r/assets/img/team-hero.jpg?v=2",
+    "output": "apps/web/public/images/team-hero.webp",
+    "rights_status": "[TBD - license]",
+    "description": "Team photograph used by the current hero"
+  },
+  {
+    "id": "team",
+    "source_url": "https://24ror.no/wp-content/uploads/2026/10/team-24t.jpg",
+    "output": "apps/web/public/images/team.webp",
+    "rights_status": "[TBD - license]",
+    "description": "Team photograph"
+  },
+  {
+    "id": "andre",
+    "source_url": "https://24ror.no/wp-content/uploads/2026/10/andre.jpg",
+    "output": "apps/web/public/images/andre.webp",
+    "rights_status": "[TBD - license]",
+    "description": "Andr\u00e9 Jacobsen, named daglig leder by the official site"
+  },
+  {
+    "id": "kenneth",
+    "source_url": "https://24ror.no/wp-content/uploads/2026/10/kenneth.jpg",
+    "output": "apps/web/public/images/kenneth.webp",
+    "rights_status": "[TBD - license]",
+    "description": "Kenneth Furulund, named serviceleder by the official site"
+  }
+]

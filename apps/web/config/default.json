@@ -1,0 +1,15 @@
+{
+  "basePath": "",
+  "siteUrl": "http://localhost:3010",
+  "infra": {
+    "config": {
+      "provider": "json"
+    },
+    "cms": {
+      "provider": "json",
+      "json": {
+        "locale": "nb-NO"
+      }
+    }
+  }
+}

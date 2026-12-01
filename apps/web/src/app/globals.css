@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@font-face { font-family: Inter; src: url('../../public/fonts/inter-variable.woff2') format('woff2'); font-weight: 400 700; font-style: normal; font-display: swap; }
+
+.entrance-lead { @apply animate-lead; }
+.entrance-support { @apply animate-support; }
+.entrance-photo { @apply animate-photo; }
+[data-reveal] { @apply transition-[opacity,transform] duration-reveal ease-out; }
+[data-reveal="waiting"] { @apply translate-y-4 opacity-0; }
+[data-reveal="shown"] { @apply translate-y-0 opacity-100; }
+.press { @apply transition-[transform,background-color,color] duration-release ease-out; }
+html[data-input="pointer"] .press:active { @apply scale-press duration-press; }
+.row-arrow { @apply transition-transform duration-gentle ease-out; }
+@media (hover: hover) and (pointer: fine) {
+  .service-row:hover .row-arrow { @apply translate-x-1; }
+  .press.bg-blue:hover { @apply border-blue-hover bg-blue-hover; }
+  .press.bg-pink:hover { @apply border-pink-hover bg-pink-hover; }
+  .press.bg-white:hover { @apply bg-sky; }
+}
+html[data-input="keyboard"] .press,
+html[data-input="keyboard"] .row-arrow,
+[data-reveal]:focus-within { @apply transition-none; }
+html[data-input="keyboard"] .entrance-lead,
+html[data-input="keyboard"] .entrance-support,
+html[data-input="keyboard"] .entrance-photo { @apply animate-none; }
+html[data-input="keyboard"] [data-reveal],
+[data-reveal]:focus-within { @apply transform-none opacity-100 transition-none; }
+@media (prefers-reduced-motion: reduce) {
+  .entrance-lead, .entrance-support, .entrance-photo { @apply animate-gentle; }
+  [data-reveal] { @apply transform-none duration-release; }
+  .row-arrow, .service-row:hover .row-arrow,
+  html[data-input="pointer"] .press:active { @apply transform-none; }
+}

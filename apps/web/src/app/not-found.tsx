@@ -1,0 +1,2 @@
+import { getContent, basePath } from '../lib/content';
+export default function NotFound() { const c = getContent(); return <main id="main" className="mx-auto max-w-site px-gutter py-section"><h1 className="text-section-title font-semibold">{c.common.notFoundTitle}</h1><p className="mt-6 text-muted">{c.common.notFoundText}</p><a className="mt-8 inline-block text-blue underline" href={`${basePath}/`}>{c.common.back}</a></main>; }
